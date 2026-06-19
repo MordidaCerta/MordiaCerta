@@ -1,0 +1,81 @@
+/* seletor:
+. -> classe
+# -> id
+ */
+header{
+    background-color: #000000;
+
+    height: 75px;
+
+    /* Borda: */
+    box-shadow: 1px 4px 4px 0px #00000055;
+    position: relative;
+}
+
+.cabecalho{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+}
+
+.cabecalho img{
+    height: 60px;
+}
+
+.link_header{
+    margin-left: 45px;
+
+    color: #ffff;
+    background-color: #000000;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 768px){
+    .cabecalho img{
+        height: 35px;
+    }
+
+    .link_header{
+        margin-left: 10px;
+    }
+}
+/* botão base (já existente como .link_header) */
+button.link_header {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background .18s ease, transform .08s ease, box-shadow .18s ease;
+}
+
+/* estilo específico do logout */
+button.link_header.logout {
+  background: linear-gradient(90deg, #ff5f6d 0%, #ffc371 100%);
+  color: #8C0902;
+  border: none;
+  box-shadow: 0 6px 18px rgba(255, 99, 71, 0.15);
+}
+
+/* hover / focus / active */
+button.link_header.logout:hover,
+button.link_header.logout:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(255, 99, 71, 0.18);
+  outline: none;
+}
+button.link_header.logout:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+/* versão compacta para telas pequenas */
+@media (max-width: 520px) {
+  button.link_header.logout {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+}
